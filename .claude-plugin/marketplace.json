@@ -1,0 +1,5 @@
+{
+  "name": "bigcuherd-themes",
+  "owner": { "name": "Bigcuherd" },
+  "plugins": [{ "name": "santa-backdrop", "source": "./santa-backdrop" }]
+}
